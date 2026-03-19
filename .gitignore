@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+.DS_Store
+.idea/
+database/data/
+uploads/
+invoices/
+*.bat
+*.md
+!README.md
+!BUILD_PROMPT.md
